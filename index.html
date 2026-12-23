@@ -547,23 +547,28 @@
                 <span class="px-2 py-0.5 text-xs rounded bg-[var(--tint)] text-[var(--ink)]">1:N 關聯查詢</span>
               </div>
 
-              <div class="no-print pt-1 flex flex-wrap items-center gap-5 text-sm">
-                <button
-                  type="button"
-                  onclick="openProjectModal('scp')"
-                  class="font-medium text-[var(--ink)] hover:text-[var(--prussian)] underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--prussian)] rounded-sm"
-                >
-                  查看系統架構與介面細節
-                </button>
-                <a
-                  href="https://myological-elnora-citizenly.ngrok-free.dev/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center gap-1 font-medium text-[var(--prussian)] hover:text-[var(--prussian-hover)] underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--prussian)] rounded-sm"
-                >
-                  開啟系統展示站
-                  <svg aria-hidden="true" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
-                </a>
+              <div class="no-print pt-1 space-y-2">
+                <div class="flex flex-wrap items-center gap-5 text-sm">
+                  <button
+                    type="button"
+                    onclick="openProjectModal('scp')"
+                    class="font-medium text-[var(--ink)] hover:text-[var(--prussian)] underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--prussian)] rounded-sm"
+                  >
+                    查看系統架構與介面細節
+                  </button>
+                  <a
+                    href="https://myological-elnora-citizenly.ngrok-free.dev/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 font-medium text-[var(--prussian)] hover:text-[var(--prussian-hover)] underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--prussian)] rounded-sm"
+                  >
+                    開啟系統展示站
+                    <svg aria-hidden="true" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/></svg>
+                  </a>
+                </div>
+                <p class="text-xs text-[var(--muted)] leading-relaxed">
+                  ※ 展示站係由本機端對外開放（Port Forwarding），若目前無法開啟代表本機服務尚未啟動，歡迎聯繫即時開啟體驗。
+                </p>
               </div>
             </div>
           </div>
@@ -1218,7 +1223,8 @@
         bullets: [
           { label: 'Java Spring Boot 與 JSP 全端架構', text: '以 Java Spring Boot 搭建後端服務架構，搭配 JSP 進行畫面渲染與表單資料綁定，完成前後端資料串接與邏輯處理。' },
           { label: '雲端 PostgreSQL 與 1:N 關聯查詢', text: '串接雲端 PostgreSQL 資料庫，實作 1:N（一對多）關聯式資料表查詢、條件篩選與後台資料增刪查改（CRUD）管理功能。' },
-          { label: '主題介面與前端互動視覺彩蛋', text: '以 SCP 基金會科幻情境發想「山谷港異常湖區監測總部」終端介面，並加入前端互動視覺彩蛋，兼顧系統功能與互動趣味性。' }
+          { label: '主題介面與前端互動視覺彩蛋', text: '以 SCP 基金會科幻情境發想「山谷港異常湖區監測總部」終端介面，並加入前端互動視覺彩蛋，兼顧系統功能與互動趣味性。' },
+          { label: '展示站連線說明', text: '此展示站係由個人本機透過 Port Forwarding 對外開放，若點開時無法連線代表目前尚未啟動本機服務，歡迎來信告知即可立即開啟體驗。' }
         ],
         tags: ['Java Spring Boot', 'JSP', 'PostgreSQL', '1:N 關聯式查詢', '條件篩選', '後台管理'],
         link: 'https://myological-elnora-citizenly.ngrok-free.dev/',
